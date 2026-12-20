@@ -1,10 +1,11 @@
 {
   "version": 1,
+  "oompah": { "version": "v0.2.0", "sha256": "dacd3a88c8af0ccf22dc910b54e66e982591a748e7162ee24664cdead4ba1155" },
   "control": { "status_issue": 1 },
   "harnesses": {
-    "local":  { "about": "OpenCode on the local Qwen server", "model": null, "max_runs": 1 },
-    "kiro":   { "about": "Kiro (KAS)", "model": "amazon-ergo", "max_runs": 1 },
-    "claude": { "about": "Claude Code", "model": "sonnet", "max_runs": 1 }
+    "local":  { "about": "OpenCode on the local Qwen server", "model": null, "models": [], "max_runs": 1 },
+    "kiro":   { "about": "Kiro (KAS)", "model": "amazon-ergo", "models": ["amazon-ergo", "claude-sonnet-5.5", "claude-opus-5.5"], "max_runs": 1 },
+    "claude": { "about": "Claude Code", "model": "sonnet", "models": ["sonnet", "opus"], "max_runs": 1 }
   },
   "defaults": {
     "harness": "local",
