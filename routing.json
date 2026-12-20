@@ -3,7 +3,7 @@
   "control": { "status_issue": 1 },
   "harnesses": {
     "local":  { "about": "OpenCode on the local Qwen server", "model": null, "max_runs": 1 },
-    "kiro":   { "about": "Kiro (KAS)", "model": "claude-sonnet-5.5", "max_runs": 1 },
+    "kiro":   { "about": "Kiro (KAS)", "model": "amazon-ergo", "max_runs": 1 },
     "claude": { "about": "Claude Code", "model": "sonnet", "max_runs": 1 }
   },
   "defaults": {
