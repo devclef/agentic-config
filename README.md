@@ -30,3 +30,11 @@ To see what a ticket would do:
     python3 oompah_dispatch.py explain routing.json devclef/oxidize backend-dev harness:claude
 
 The keys and labels are described in oompah's README.
+
+## This repo is in the loop too
+
+A ticket here labelled `agent:config` is worked by an agent like any other:
+it may change `routing.json` and this README, nothing else
+(`.github/agents.json`). Its pull requests wait for me to merge them
+(`merge: human` under this repo in `routing.json`), because a merge here
+changes what every Crew does within a minute.

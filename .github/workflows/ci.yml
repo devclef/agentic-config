@@ -1,18 +1,21 @@
 name: CI
+
+# The same script the agent loop runs after each step. `CI OK` is the one
+# check the loop waits for.
 on:
   push:
     branches: [main]
   pull_request:
+
 permissions:
   contents: read
+
 jobs:
-  routing:
-    name: routing.json is valid
+  check:
+    name: CI OK
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with:
-          repository: devclef/oompah
-          path: oompah
-      - run: python3 oompah/oompah_dispatch.py check routing.json
+      - name: Checks
+        run: bash scripts/check.sh

@@ -38,6 +38,13 @@
       "merge": "human",
       "targeted_checks": "`python3 -m unittest tests.test_routing -q`, `python3 -m unittest tests.test_dispatch.<Class> -q`"
     },
+    "devclef/agentic-config": {
+      "enabled": false,
+      "name": "agentic-config",
+      "guide": "README.md",
+      "merge": "human",
+      "targeted_checks": "`python3 -m json.tool routing.json`"
+    },
     "devclef/shoebox": {
       "enabled": false,
       "name": "shoebox",

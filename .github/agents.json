@@ -1,0 +1,20 @@
+{
+  "_comment": "Path ownership per role agent, read by the pr-policy check, the dispatcher and tools/project.py in devclef/oompah. Paths no role owns are owner-only: an agent PR that touches them fails the policy check.",
+  "shared": [],
+  "roles": {
+    "config": [
+      "routing.json",
+      "README.md"
+    ]
+  },
+  "descriptions": {
+    "config": "agentic-config maintainer: changes routing.json, the file that says which agent harness works which ticket.",
+    "qa": "agentic-config independent reviewer: checks a routing change against its ticket and README.md, writes .qa/verdict.json."
+  },
+  "shell": [
+    "python3 *"
+  ],
+  "owner_only": [],
+  "exclude_from_size": [],
+  "max_changed_lines": 300
+}
