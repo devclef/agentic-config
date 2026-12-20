@@ -51,6 +51,13 @@
     "devclef/slackwatch": {
       "name": "slackwatch",
       "targeted_checks": "`cargo test --locked <filter>`, `cargo clippy --locked --all-targets`, `npx --prefix frontend vitest run <file>`"
+    },
+    "devclef/efterhand": {
+      "name": "efterhand",
+      "guide": "README.md",
+      "required_checks": ["ci-gate", "policy"],
+      "ci_workflow": "ci",
+      "targeted_checks": "`npx vitest run <path>`, `npm run lint`, `npm run typecheck`"
     }
   }
 }
