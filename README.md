@@ -1,4 +1,4 @@
-# devops-agentic
+# agentic-config
 
 My deployment of [oompah](https://github.com/devclef/oompah): which agent
 harness works which ticket, across my projects.
