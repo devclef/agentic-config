@@ -44,12 +44,10 @@
       "targeted_checks": "`python3 -m json.tool routing.json`"
     },
     "devclef/shoebox": {
-      "enabled": false,
       "name": "shoebox",
       "targeted_checks": "`cargo clippy --locked --all-targets`, `cargo test --locked <filter>`, `npx --yes yarn@1.22.22 --cwd frontend tsc --noEmit`"
     },
     "devclef/slackwatch": {
-      "enabled": false,
       "name": "slackwatch",
       "targeted_checks": "`cargo test --locked <filter>`, `cargo clippy --locked --all-targets`, `npx --prefix frontend vitest run <file>`"
     }
