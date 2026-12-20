@@ -32,14 +32,12 @@
       "targeted_checks": "`cargo test --test <name>`, `cargo test <filter>`, `cargo clippy --all-targets`, `npx vitest run <file>`"
     },
     "devclef/oompah": {
-      "enabled": false,
       "name": "oompah",
       "guide": "README.md",
       "merge": "human",
       "targeted_checks": "`python3 -m unittest tests.test_routing -q`, `python3 -m unittest tests.test_dispatch.<Class> -q`"
     },
     "devclef/agentic-config": {
-      "enabled": false,
       "name": "agentic-config",
       "guide": "README.md",
       "merge": "human",
