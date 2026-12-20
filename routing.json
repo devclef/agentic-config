@@ -35,6 +35,7 @@
     "devclef/oompah": {
       "name": "oompah",
       "guide": "README.md",
+      "reviewer": "claude",
       "targeted_checks": "`python3 -m unittest tests.test_routing -q`, `python3 -m unittest tests.test_dispatch.<Class> -q`"
     },
     "devclef/agentic-config": {
