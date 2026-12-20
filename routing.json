@@ -8,13 +8,13 @@
     "claude": { "about": "Claude Code", "model": "sonnet", "models": ["sonnet", "opus"], "max_runs": 1 }
   },
   "defaults": {
-    "harness": "local",
+    "harness": "kiro",
     "fix_runs": 3,
-    "escalation": [{ "harness": "kiro", "fix_runs": 3 }],
+    "escalation": [{ "harness": "claude", "fix_runs": 3 }],
     "review": true,
-    "reviewer": "local",
+    "reviewer": "kiro",
     "merge": "auto",
-    "fallback": { "after_minutes": 30, "to": ["local"] },
+    "fallback": { "after_minutes": 30, "to": ["claude"] },
     "roles": {
       "spec-author": {
         "harness": "kiro",
