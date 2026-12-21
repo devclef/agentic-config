@@ -59,6 +59,7 @@
     },
     "devclef/efterhand": {
       "name": "efterhand",
+      "enabled": false,
       "guide": "README.md",
       "required_checks": ["ci-gate", "policy"],
       "ci_workflow": "ci",
