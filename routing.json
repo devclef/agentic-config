@@ -48,19 +48,22 @@
     "devclef/shoebox": {
       "name": "shoebox",
       "targeted_checks": "`cargo clippy --locked --all-targets`, `cargo test --locked <filter>`, `npx --yes yarn@1.22.22 --cwd frontend tsc --noEmit`",
-      "dependabot": { "merge": "on", "fix": "on", "major": true }
+      "dependabot": { "merge": "on", "fix": "on", "major": true },
+      "reviewer": "claude"
     },
     "devclef/slackwatch": {
       "name": "slackwatch",
       "targeted_checks": "`cargo test --locked <filter>`, `cargo clippy --locked --all-targets`, `npx --prefix frontend vitest run <file>`",
-      "dependabot": { "merge": "on", "fix": "on", "major": true }
+      "dependabot": { "merge": "on", "fix": "on", "major": true },
+      "reviewer": "claude"
     },
     "devclef/efterhand": {
       "name": "efterhand",
       "guide": "README.md",
       "required_checks": ["ci-gate", "policy"],
       "ci_workflow": "ci",
-      "targeted_checks": "`npx vitest run <path>`, `npm run lint`, `npm run typecheck`"
+      "targeted_checks": "`npx vitest run <path>`, `npm run lint`, `npm run typecheck`",
+      "reviewer": "claude"
     },
     "devclef/devclef_site": {
       "name": "devclef_site",
