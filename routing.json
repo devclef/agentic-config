@@ -58,6 +58,10 @@
       "required_checks": ["ci-gate", "policy"],
       "ci_workflow": "ci",
       "targeted_checks": "`npx vitest run <path>`, `npm run lint`, `npm run typecheck`"
+    },
+    "devclef/devclef_site": {
+      "name": "devclef_site",
+      "targeted_checks": "`bash scripts/zola.sh build --output-dir .cache/site --force`, `bash scripts/zola.sh --config config.next.toml build --output-dir .cache/site-next --force`, `python3 -m unittest tests.<module> -q`"
     }
   }
 }
