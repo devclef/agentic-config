@@ -30,7 +30,8 @@
       "marker": "oxidize-dispatch",
       "notes_marker": "oxidize-agent-notes",
       "agent_name": "{role}",
-      "targeted_checks": "`cargo test --test <name>`, `cargo test <filter>`, `cargo clippy --all-targets`, `npx vitest run <file>`"
+      "targeted_checks": "`cargo test --test <name>`, `cargo test <filter>`, `cargo clippy --all-targets`, `npx vitest run <file>`",
+      "dependabot": { "merge": "on", "fix": "on", "major": true }
     },
     "devclef/oompah": {
       "name": "oompah",
@@ -46,11 +47,13 @@
     },
     "devclef/shoebox": {
       "name": "shoebox",
-      "targeted_checks": "`cargo clippy --locked --all-targets`, `cargo test --locked <filter>`, `npx --yes yarn@1.22.22 --cwd frontend tsc --noEmit`"
+      "targeted_checks": "`cargo clippy --locked --all-targets`, `cargo test --locked <filter>`, `npx --yes yarn@1.22.22 --cwd frontend tsc --noEmit`",
+      "dependabot": { "merge": "on", "fix": "on", "major": true }
     },
     "devclef/slackwatch": {
       "name": "slackwatch",
-      "targeted_checks": "`cargo test --locked <filter>`, `cargo clippy --locked --all-targets`, `npx --prefix frontend vitest run <file>`"
+      "targeted_checks": "`cargo test --locked <filter>`, `cargo clippy --locked --all-targets`, `npx --prefix frontend vitest run <file>`",
+      "dependabot": { "merge": "on", "fix": "on", "major": true }
     },
     "devclef/efterhand": {
       "name": "efterhand",
