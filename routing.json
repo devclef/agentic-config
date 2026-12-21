@@ -36,7 +36,7 @@
     "devclef/oompah": {
       "name": "oompah",
       "guide": "README.md",
-      "reviewer": "claude",
+      "reviewer": "kiro",
       "targeted_checks": "`python3 -m unittest tests.test_routing -q`, `python3 -m unittest tests.test_dispatch.<Class> -q`"
     },
     "devclef/agentic-config": {
@@ -49,13 +49,13 @@
       "name": "shoebox",
       "targeted_checks": "`cargo clippy --locked --all-targets`, `cargo test --locked <filter>`, `npx --yes yarn@1.22.22 --cwd frontend tsc --noEmit`",
       "dependabot": { "merge": "on", "fix": "on", "major": true },
-      "reviewer": "claude"
+      "reviewer": "kiro"
     },
     "devclef/slackwatch": {
       "name": "slackwatch",
       "targeted_checks": "`cargo test --locked <filter>`, `cargo clippy --locked --all-targets`, `npx --prefix frontend vitest run <file>`",
       "dependabot": { "merge": "on", "fix": "on", "major": true },
-      "reviewer": "claude"
+      "reviewer": "kiro"
     },
     "devclef/efterhand": {
       "name": "efterhand",
@@ -63,7 +63,7 @@
       "required_checks": ["ci-gate", "policy"],
       "ci_workflow": "ci",
       "targeted_checks": "`npx vitest run <path>`, `npm run lint`, `npm run typecheck`",
-      "reviewer": "claude"
+      "reviewer": "kiro"
     },
     "devclef/devclef_site": {
       "name": "devclef_site",
