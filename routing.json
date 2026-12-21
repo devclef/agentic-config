@@ -10,11 +10,11 @@
   "defaults": {
     "harness": "kiro",
     "fix_runs": 3,
-    "escalation": [{ "harness": "claude", "fix_runs": 3 }],
+    "escalation": [{ "harness": "kiro", "fix_runs": 3 }],
     "review": true,
     "reviewer": "kiro",
     "merge": "auto",
-    "fallback": { "after_minutes": 30, "to": ["claude"] },
+    "fallback": { "after_minutes": 30, "to": ["kiro"] },
     "roles": {
       "spec-author": {
         "harness": "kiro",
