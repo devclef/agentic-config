@@ -68,7 +68,6 @@
     },
     "devclef/heat-plan-slack-house": {
       "name": "heat-plan",
-      "enabled": false,
       "guide": "README.md",
       "targeted_checks": "`python3 -m unittest tests.test_<name> -q`"
     }
