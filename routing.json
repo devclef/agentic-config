@@ -4,8 +4,8 @@
   "control": { "status_issue": 1 },
   "harnesses": {
     "local":  { "about": "OpenCode on the local Qwen server", "model": null, "models": [], "max_runs": 1, "tick_budget_secs": 15 },
-    "kiro":   { "about": "Kiro (KAS)", "model": "amazon-ergo", "models": ["amazon-ergo", "claude-sonnet-5.5", "claude-opus-5.5"], "max_runs": 2, "max_runs_per_project": 1, "tick_budget_secs": 15 },
-    "claude": { "about": "Claude Code", "model": "sonnet", "models": ["sonnet", "opus"], "max_runs": 1, "tick_budget_secs": 15 }
+    "kiro":   { "about": "Kiro (KAS)", "model": "amazon-ergo", "models": ["amazon-ergo", "claude-sonnet-5.5", "claude-opus-5.5"], "max_runs": 3, "max_runs_per_project": 1, "tick_budget_secs": 15 },
+    "claude": { "about": "Claude Code", "model": "sonnet", "models": ["sonnet", "opus"], "max_runs": 3, "max_runs_per_project": 1, "tick_budget_secs": 15 }
   },
   "defaults": {
     "harness": "kiro",
