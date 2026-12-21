@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "oompah": { "version": "v0.3.0", "sha256": "9f6bc7846fb65fa19ede7510dceb00cc31fa2f06104391fb5c00cb5cc9b8cde0" },
+  "oompah": { "version": "v0.4.0", "sha256": "ad827b763d05a4592c419c8baa990cad32f3f07c5a19944b2e2b6524de81c996" },
   "control": { "status_issue": 1 },
   "harnesses": {
     "local":  { "about": "OpenCode on the local Qwen server", "model": null, "models": [], "max_runs": 1 },
