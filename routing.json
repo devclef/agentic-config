@@ -64,7 +64,13 @@
       "required_checks": ["ci-gate", "policy"],
       "ci_workflow": "ci",
       "targeted_checks": "`npx vitest run <path>`, `npm run lint`, `npm run typecheck`",
-      "reviewer": "kiro"
+      "reviewer": "kiro",
+      "roles": {
+        "platform-dev": { "harness": "kiro", "reviewer": "claude", "escalation": [{ "harness": "claude", "fix_runs": 3 }], "fallback": { "after_minutes": 30, "to": ["claude"] } },
+        "crypto-dev": { "harness": "kiro", "reviewer": "claude", "escalation": [{ "harness": "claude", "fix_runs": 3 }], "fallback": { "after_minutes": 30, "to": ["claude"] } },
+        "frontend-dev": { "harness": "claude", "reviewer": "kiro", "escalation": [{ "harness": "kiro", "fix_runs": 3 }], "fallback": { "after_minutes": 30, "to": ["kiro"] } },
+        "data-dev": { "harness": "claude", "reviewer": "kiro", "escalation": [{ "harness": "kiro", "fix_runs": 3 }], "fallback": { "after_minutes": 30, "to": ["kiro"] } }
+      }
     },
     "devclef/devclef_site": {
       "name": "devclef_site",
