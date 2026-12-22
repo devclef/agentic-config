@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "oompah": { "version": "v0.5.0", "sha256": "f99409f8038d9fdae560c4219489226d98128d25ee83d18af79ad3b8a4e984f9" },
+  "oompah": { "version": "v0.6.0", "sha256": "4f9f65dfbaa0468384e817e6a797af304de05113ffe07efef417d553b97228cf" },
   "control": { "status_issue": 1 },
   "harnesses": {
     "local":  { "about": "OpenCode on the local Qwen server, or Proton Lumo with a model: label", "model": null, "models": ["llama_cpp/qwen4-35b-a3b", "llama_cpp/qwen3.8-27b", "lumo/lumo-max", "lumo/lumo-lite"], "max_runs": 1, "tick_budget_secs": 60 },
