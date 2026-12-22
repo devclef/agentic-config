@@ -4,7 +4,7 @@
   "control": { "status_issue": 1 },
   "harnesses": {
     "local":  { "about": "OpenCode on the local Qwen server, or Proton Lumo with a model: label", "model": null, "models": ["llama_cpp/qwen4-35b-a3b", "llama_cpp/qwen3.8-27b", "lumo/lumo-max", "lumo/lumo-lite"], "max_runs": 1, "tick_budget_secs": 60 },
-    "kiro":   { "about": "Kiro (KAS)", "model": "amazon-ergo", "models": ["amazon-ergo", "claude-sonnet-5.5", "claude-opus-5.5"], "max_runs": 1, "max_runs_per_project": 1, "tick_budget_secs": 60 },
+    "kiro":   { "about": "Kiro (KAS)", "model": "claude-opus-5.5", "models": ["amazon-ergo", "claude-sonnet-5.5", "claude-opus-5.5"], "max_runs": 1, "max_runs_per_project": 1, "tick_budget_secs": 60 },
     "claude": { "about": "Claude Code", "model": "sonnet", "models": ["sonnet", "opus"], "max_runs": 3, "max_runs_per_project": 1, "tick_budget_secs": 60 }
   },
   "defaults": {
@@ -59,7 +59,7 @@
     },
     "devclef/efterhand": {
       "name": "efterhand",
-      "enabled": false,
+      "harness": "kiro",
       "guide": "README.md",
       "required_checks": ["ci-gate", "policy"],
       "ci_workflow": "ci",
