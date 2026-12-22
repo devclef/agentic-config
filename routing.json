@@ -64,6 +64,7 @@
       "required_checks": ["ci-gate", "policy"],
       "ci_workflow": "ci",
       "targeted_checks": "`npx vitest run <path>`, `npm run lint`, `npm run typecheck`",
+      "dependabot": { "merge": "on", "fix": "on", "major": true },
       "reviewer": "kiro",
       "roles": {
         "platform-dev": { "harness": "kiro", "reviewer": "claude", "escalation": [{ "harness": "claude", "fix_runs": 3 }], "fallback": { "after_minutes": 30, "to": ["claude"] } },
