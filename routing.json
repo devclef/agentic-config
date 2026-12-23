@@ -48,19 +48,14 @@
   "defaults": {
     "harness": "kiro",
     "fix_runs": 3,
-    "escalation": [
-      {
-        "harness": "claude",
-        "fix_runs": 3
-      }
-    ],
+    "escalation": [],
     "review": true,
-    "reviewer": "claude",
+    "reviewer": "kiro",
     "merge": "auto",
     "fallback": {
       "after_minutes": 30,
       "to": [
-        "claude"
+        "kiro"
       ]
     },
     "roles": {
@@ -68,7 +63,7 @@
         "harness": "kiro",
         "escalation": [],
         "review": true,
-        "reviewer": "claude",
+        "reviewer": "kiro",
         "merge": "auto"
       }
     }
@@ -107,45 +102,12 @@
     },
     "devclef/agentic-config": {
       "name": "agentic-config",
-      "harness": "claude",
-      "reviewer": "kiro",
-      "escalation": [
-        {
-          "harness": "kiro",
-          "fix_runs": 3
-        }
-      ],
-      "fallback": {
-        "after_minutes": 30,
-        "to": [
-          "kiro"
-        ]
-      },
       "guide": "README.md",
       "merge": "human",
       "targeted_checks": "`python3 -m json.tool routing.json`"
     },
     "devclef/shoebox": {
       "name": "shoebox",
-      "harness": "claude",
-      "reviewer": "kiro",
-      "escalation": [
-        {
-          "harness": "kiro",
-          "fix_runs": 3
-        }
-      ],
-      "fallback": {
-        "after_minutes": 30,
-        "to": [
-          "kiro"
-        ]
-      },
-      "roles": {
-        "spec-author": {
-          "escalation": []
-        }
-      },
       "targeted_checks": "`cargo clippy --locked --all-targets`, `cargo test --locked <filter>`, `npx --yes yarn@1.22.22 --cwd frontend tsc --noEmit`",
       "dependabot": {
         "merge": "on",
@@ -176,118 +138,14 @@
         "merge": "on",
         "fix": "on",
         "major": true
-      },
-      "roles": {
-        "platform-dev": {
-          "harness": "kiro",
-          "reviewer": "claude",
-          "escalation": [
-            {
-              "harness": "claude",
-              "fix_runs": 3
-            }
-          ],
-          "fallback": {
-            "after_minutes": 30,
-            "to": [
-              "claude"
-            ]
-          }
-        },
-        "crypto-dev": {
-          "harness": "kiro",
-          "reviewer": "claude",
-          "escalation": [
-            {
-              "harness": "claude",
-              "fix_runs": 3
-            }
-          ],
-          "fallback": {
-            "after_minutes": 30,
-            "to": [
-              "claude"
-            ]
-          }
-        },
-        "frontend-dev": {
-          "harness": "claude",
-          "reviewer": "kiro",
-          "escalation": [
-            {
-              "harness": "kiro",
-              "fix_runs": 3
-            }
-          ],
-          "fallback": {
-            "after_minutes": 30,
-            "to": [
-              "kiro"
-            ]
-          }
-        },
-        "data-dev": {
-          "harness": "claude",
-          "reviewer": "kiro",
-          "escalation": [
-            {
-              "harness": "kiro",
-              "fix_runs": 3
-            }
-          ],
-          "fallback": {
-            "after_minutes": 30,
-            "to": [
-              "kiro"
-            ]
-          }
-        }
       }
     },
     "devclef/devclef_site": {
       "name": "devclef_site",
-      "harness": "claude",
-      "reviewer": "kiro",
-      "escalation": [
-        {
-          "harness": "kiro",
-          "fix_runs": 3
-        }
-      ],
-      "fallback": {
-        "after_minutes": 30,
-        "to": [
-          "kiro"
-        ]
-      },
-      "roles": {
-        "spec-author": {
-          "escalation": []
-        }
-      },
       "targeted_checks": "`bash scripts/zola.sh build --output-dir .cache/site --force`, `bash scripts/zola.sh --config config.next.toml build --output-dir .cache/site-next --force`, `python3 -m unittest tests.<module> -q`"
     },
     "devclef/heat-plan-slack-house": {
       "name": "heat-plan",
-      "harness": "claude",
-      "reviewer": "kiro",
-      "escalation": [
-        {
-          "harness": "kiro",
-          "fix_runs": 3
-        }
-      ],
-      "fallback": {
-        "after_minutes": 30,
-        "to": [
-          "kiro"
-        ]
-      },
-      "roles": {
-        "spec-author": {
-          "escalation": []
-        }
-      },
       "guide": "README.md",
       "targeted_checks": "`python3 -m unittest tests.test_<name> -q`"
     }
