@@ -83,6 +83,15 @@
         "merge": "on",
         "fix": "on",
         "major": true
+      },
+      "release": {
+        "allowed": true,
+        "version_file": "Cargo.toml",
+        "version_pattern": "^version = \"(\\d+\\.\\d+\\.\\d+)\"$",
+        "lock_file": "Cargo.lock",
+        "lock_package": "oxidize",
+        "release_notes": true,
+        "auto_after_merge": true
       }
     },
     "devclef/oompah": {
