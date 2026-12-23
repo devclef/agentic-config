@@ -37,7 +37,8 @@
       "name": "oompah",
       "guide": "README.md",
       "reviewer": "kiro",
-      "targeted_checks": "`python3 -m unittest tests.test_routing -q`, `python3 -m unittest tests.test_dispatch.<Class> -q`"
+      "targeted_checks": "`python3 -m unittest tests.test_routing -q`, `python3 -m unittest tests.test_dispatch.<Class> -q`",
+      "release": { "allowed": true, "auto_after_merge": true, "rollout": true }
     },
     "devclef/agentic-config": {
       "name": "agentic-config",
