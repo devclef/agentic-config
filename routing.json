@@ -67,7 +67,8 @@
       "spec-author": {
         "harness": "kiro",
         "escalation": [],
-        "review": false,
+        "review": true,
+        "reviewer": "claude",
         "merge": "auto"
       }
     }
@@ -98,6 +99,11 @@
       "name": "oompah",
       "guide": "README.md",
       "reviewer": "kiro",
+      "roles": {
+        "spec-author": {
+          "reviewer": "claude"
+        }
+      },
       "targeted_checks": "`python3 -m unittest tests.test_routing -q`, `python3 -m unittest tests.test_dispatch.<Class> -q`",
       "release": {
         "allowed": true,
@@ -119,7 +125,12 @@
         "fix": "on",
         "major": true
       },
-      "reviewer": "kiro"
+      "reviewer": "kiro",
+      "roles": {
+        "spec-author": {
+          "reviewer": "claude"
+        }
+      }
     },
     "devclef/slackwatch": {
       "name": "slackwatch",
