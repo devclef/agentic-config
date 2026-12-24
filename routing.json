@@ -40,7 +40,7 @@
         "opus",
         "claude-opus-5-6"
       ],
-      "max_runs": 3,
+      "max_runs": 2,
       "max_runs_per_project": 1,
       "tick_budget_secs": 60
     }
