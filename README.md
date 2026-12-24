@@ -25,6 +25,10 @@ ignored by the dispatchers, which keep using the last good one.
 | Do any of this for one project only | the same keys under `projects.<repo>` |
 | Do it for one ticket | a label on the issue: `harness:`, `reviewer:`, `approval:`, `escalate:`, `fallback:` |
 
+In labels Kiro is called `k` (`harness:k`, `reviewer:k`, ...; `harnesses.kiro.label`).
+The Kiro GitHub app starts its own session on any issue label with "kiro" in its
+name, so a `harness:kiro` label puts two agents on the ticket.
+
 To see what a ticket would do:
 
     python3 oompah_dispatch.py explain routing.json devclef/oxidize backend-dev harness:claude
