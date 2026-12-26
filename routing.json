@@ -1,8 +1,8 @@
 {
   "version": 1,
   "oompah": {
-    "version": "v0.9.0",
-    "sha256": "4e48a50cb7d17a607a51b763710dfb8f652ad3eb725aac9b6c3eca444893da34"
+    "version": "v0.9.1",
+    "sha256": "1b937be58772f846a74f13f2c214e38cfc9c0b93dc1176714dbf4e2f3727c76f"
   },
   "control": {
     "status_issue": 1
